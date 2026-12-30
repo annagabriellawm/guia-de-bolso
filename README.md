@@ -2,4 +2,4 @@
 
 Por Anna Gabriella Wiggin. Versão 30/12/2026.
 
-https://annagabriellawm.github.io/guia-de-bolso/
+https://guia-de-bolso-do-generalista.netlify.app/

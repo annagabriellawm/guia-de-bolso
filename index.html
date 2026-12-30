@@ -367,6 +367,7 @@ nav .list .lst{margin-bottom:10px}
 .dr,.alm,.map button,.map .rp,.map .an,.band div,.rg label,.rsm li>span{overflow-wrap:anywhere}.dr>*{min-width:0}
 .dr>b,.dr{position:relative}.dr .sr{left:0}
 
+@media(max-width:700px){.selo .tabbar{padding-bottom:calc(60px + env(safe-area-inset-bottom))}.selo body{padding-bottom:calc(120px + env(safe-area-inset-bottom))}.selo .rst:not([hidden]){bottom:calc(117px + env(safe-area-inset-bottom))}}
 header .by{margin:2px 0 0;font-size:15px;color:#fffffff0}
 .verl{font-size:13px;color:var(--muted);margin:0 0 8px}.verl button{font:inherit;color:var(--brand);background:none;border:0;padding:6px 2px;margin:-6px 0;text-decoration:underline;cursor:pointer}
 .homev{font-size:14px;color:var(--muted);margin:18px 0 0}.homev a{color:var(--brand);display:inline-block;padding:8px 0}
@@ -4636,6 +4637,8 @@ let rstIO = null, rstOut = false, rstR = null;
 function rstUp() { const b = $('#rst'); if (!b) return; b.hidden = !rstR || !rstOut; if (b.hidden) return; b.dataset.l = rstR.level || 'ok'; b.innerHTML = `<b>${esc(String(rstR.value).replace(/(\d)\.(\d)/, '$1,$2'))}${rstR.unit ? ` <small>${esc(rstR.unit)}</small>` : ''}</b><span>${esc(rstR.label)}</span><i>Ver</i>`; }
 
 
+// no plano gratuito do Netlify ha um selo fixo no canto inferior direito: a barra sobe para nao ficar embaixo dele
+if (/\.netlify\.app$/.test(location.hostname)) { const s = () => document.documentElement.classList.toggle('selo', navigator.onLine); s(); addEventListener('online', s); addEventListener('offline', s); }
 // ===== versão, cópia de segurança e uso fora do Claude =====
 const VERSAO = '2026-12-30', AUTORA = 'Anna Gabriella Wiggin';
 const verData = () => { const r = FLOWS.reduce((m, f) => f.rev && f.rev > m ? f.rev : m, ''); return r > VERSAO.slice(0, 7) ? r : VERSAO; };
