@@ -11,7 +11,7 @@ topo = um(r'<link rel="manifest".*?(?=<title>)', velho)
 sw = um(r"<script>if \('serviceWorker' in navigator.*?</script>\n", velho)
 pdf = um(r"const pdfLib = async.*?\n", velho)
 # o artifact pode vir embrulhado em outra pagina: fica so o documento do guia
-i = novo.rfind('<!DOCTYPE html>'); novo = novo[i:] if i > 0 else novo
+i = novo.rfind('<!DOCTYPE html>'); novo = re.sub(r'\s*</body></html>\s*$', '\n', novo[i:]) if i > 0 else novo
 s = re.sub(r'<link[^>]*fonts\.g[^>]*>\n?', '', novo)
 s = re.sub(r'<meta name="claude:search"[^>]*>\n?', '<meta name="robots" content="noindex">\n<meta name="author" content="Anna Gabriella Wiggin">\n', s)
 s = s.replace('<style>', '<style>\n' + fontes, 1)
