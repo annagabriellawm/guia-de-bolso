@@ -1,0 +1,18 @@
+GUIA DE BOLSO DO GENERALISTA, por Anna Gabriella Wiggin
+
+COMO POR NO AR (GitHub Pages, gratuito)
+1. Crie uma conta em github.com e um repositorio publico, por exemplo: guia-de-bolso
+2. No repositorio: Add file > Upload files. Envie TODOS os arquivos desta pasta (nao a pasta em si) e confirme em Commit changes.
+3. Settings > Pages > Source: Deploy from a branch. Branch: main, pasta / (root). Save.
+4. Depois de alguns minutos, a mesma pagina mostra o endereco do guia.
+
+COMO INSTALAR NO CELULAR
+iPhone: abra o endereco no Safari > Compartilhar > Adicionar a Tela de Inicio.
+Android: abra no Chrome > menu > Adicionar a tela inicial (ou Instalar app).
+Abra uma vez com internet. Depois funciona sem rede.
+
+COMO ATUALIZAR
+Envie os arquivos novos por cima dos antigos. O aplicativo busca a versao nova quando abrir com internet.
+
+IMPORTANTE
+Quem tiver o endereco consegue abrir o guia. O que voce digita fica so no seu aparelho.
