@@ -12,7 +12,7 @@ Nao usar: diretriz AUA 2026 (o site proibe uso por inteligencia artificial).
 Parado desde antes das 21h56 de 30/12: o site nao tem este arquivo. Causa confirmada pelo aviso da Netlify: creditos do mes esgotados; o site fica no ar, mas publicacoes ficam pausadas ate o proximo ciclo (ou plano pago). Ao virar o ciclo: fazer um envio ou usar Deploys > Trigger deploy. Copia sempre atual: https://annagabriellawm.github.io/guia-de-bolso/
 Para saber a versao publicada sem o cache do app: abrir /ferramentas/CONFERENCIA.md por WebFetch.
 
-Diabetes: PCDT 2026 (relatorio 1074) lido ate o fim. ADA 2027: secoes 2, 6, 9, 15 e 16 lidas ate as referencias; 10, 11 e 12 so pelo resumo das mudancas.
+Diabetes: PCDT 2026 (relatorio 1074) lido ate o fim. ADA 2027: secoes 2, 6, 9, 10, 11, 12, 15 e 16 lidas ate as referencias (12/2026), por extracao de texto; cartoes dm, has, drc, estatina, pe-diabetico-fluxo, daop e fundo-olho comparados.
 Indicadores (C1) e farmacia-popular: fonte oficial reaberta. Fadiga: revisao de 2016 na integra; AAFP por resumo. Daltonismo: resumos.
 Notificacao: tabela da Portaria 12.508 conferida (copia do Conass); caxumba e SEMANAL.
 insulina-caneta: guia da SBD reaberto. lme-guia: instrucao do MS reaberta; validade no Rio nao encontrada.
