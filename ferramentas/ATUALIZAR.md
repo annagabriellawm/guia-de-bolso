@@ -25,5 +25,11 @@
 - `fonte/guia.html`: copia do index.html do artifact. Editar aqui, atualizar o artifact com ela e so depois gerar o app.
 - `ferramentas/editar.py`: troca texto dos cartoes com conferencia. `ferramentas/testar.py`: testa todas as telas.
 - `ferramentas/CONFERENCIA.md`: o que ja foi conferido contra a fonte e o que falta.
-- Um unico push por rodada: cada push gasta creditos do plano gratis do Netlify.
+- Um unico push por rodada.
+
+## Quando publica no Netlify (regra de 31/12/2026)
+- Correcoes do dia a dia: colocar `[skip netlify]` na mensagem do ultimo commit do push. Atualiza so a copia do GitHub Pages e nao gasta credito.
+- Tarefa do dia 1o (e a de 31/01/2027): commit SEM `[skip netlify]`. Publica no Netlify tudo o que se acumulou, com 15 creditos.
+- Erro que possa causar dano (dose, contraindicacao, conduta de emergencia) ou pedido direto da Anna ou do Luiz: tambem SEM a marca.
+- O ciclo de creditos deve virar todo dia 30 (deduzido da criacao da conta em 30/12/2026).
 - Repositorio publico: nada de paciente, senha ou dado pessoal.
