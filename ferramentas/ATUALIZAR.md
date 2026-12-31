@@ -19,3 +19,10 @@
 ## Observações
 - O GitHub Pages ficou ativado, mas travado na fila em 30/12/2026. Não é usado.
 - Repositório público: não colocar dados de pacientes, senhas ou anotações pessoais.
+
+## Fonte e ferramentas (30/12/2026)
+- `fonte/guia.html`: copia do index.html do artifact. Editar aqui, atualizar o artifact com ela e so depois gerar o app.
+- `ferramentas/editar.py`: troca texto dos cartoes com conferencia. `ferramentas/testar.py`: testa todas as telas.
+- `ferramentas/CONFERENCIA.md`: o que ja foi conferido contra a fonte e o que falta.
+- Um unico push por rodada: cada push gasta creditos do plano gratis do Netlify.
+- Repositorio publico: nada de paciente, senha ou dado pessoal.
