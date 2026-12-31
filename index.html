@@ -407,7 +407,7 @@ header .by{margin:2px 0 0;font-size:15px;color:#fffffff0}
 <header>
   <div><h1><a href="#" class="home-link">Guia de bolso do generalista</a></h1><p class="by">por Anna Gabriella Wiggin</p>
   <p class="sub">Escores, fluxogramas e guias por especialidade para estágio, plantão e estudo, com referência em cada cartão.</p><p class="stats" id="stats"></p></div>
-<div hidden id="modeBtns"><details class="plantao-m" id="plantaoM"><summary>Plantão · 6 modos guiados</summary><div class="plantao-g"><button type="button" id="pcrBtn"><b>PCR</b><small>ciclos, adrenalina, registro</small></button><button type="button" id="sepBtn"><b>Sepse</b><small>pacote 1ª h, antibiótico</small></button><button type="button" id="cadBtn"><b>CAD/EHH</b><small>volume, K, insulina</small></button><button type="button" id="avcBtn"><b>AVC</b><small>janela, trombolítico</small></button><button type="button" id="anaBtn"><b>Anafilaxia</b><small>adrenalina IM</small></button><button type="button" id="partoBtn"><b>Parto</b><small>várias pacientes</small></button></div></details>
+<div hidden id="modeBtns"><details class="plantao-m" id="plantaoM"><summary>Plantão · 6 modos guiados</summary><div class="plantao-g"><button type="button" id="pcrBtn"><b>PCR</b><small>ciclos, adrenalina, registro</small></button><button type="button" id="sepBtn"><b>Sepse</b><small>pacote 1ª h, antibiótico</small></button><button type="button" id="cadBtn"><b>CAD/EHH</b><small>volume, K, insulina</small></button><button type="button" id="avcBtn"><b>AVC</b><small>janela, trombolítico</small></button><button type="button" id="anaBtn"><b>Anafilaxia</b><small>adrenalina IM</small></button><button type="button" id="partoBtn"><b>Parto</b><small>partograma, alertas</small></button></div></details>
 <details class="plantao-m aps-m" id="apsM"><summary>Atenção primária · 7 ferramentas</summary><div class="plantao-g"><button type="button" id="apsHdBtn"><b>Revisão HAS/DM</b><small>exames atrasados, metas</small></button><button type="button" id="apsInsBtn"><b>Insulina DM2</b><small>início e ajuste da NPH</small></button><button type="button" id="apsTbBtn"><b>Tuberculose</b><small>doses por peso, ILTB</small></button><button type="button" id="apsMecBtn"><b>Contracepção</b><small>critérios da OMS</small></button><button type="button" id="apsRasBtn"><b>Rastreios</b><small>o que está pendente</small></button><button type="button" id="apsPueBtn"><b>Puericultura</b><small>consulta de hoje</small></button><button type="button" id="apsPnBtn"><b>Pré-natal</b><small>consulta de hoje</small></button></div></details><style>.aps-m summary{color:#14467a}.aps-m summary::after{border-color:#14467a}.aps-m .plantao-g button{border-left-color:#8fd3b6}.aps-tg{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;margin-right:4px;vertical-align:1px;white-space:nowrap}.aps-tg.ok{background:color-mix(in srgb,var(--brand) 16%,transparent);color:var(--brand)}.aps-tg.mid{background:var(--mid);color:var(--bg)}.aps-tg.high{background:var(--high);color:var(--bg)}.aps-l{list-style:none;margin:6px 0;padding:0}.aps-l li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}.aps-l li small{color:var(--muted)}</style>
 <style>.plantao-m{margin:12px 0 0;max-width:640px}.plantao-m summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;background:#fff;color:#b3122b;font-weight:700;font-size:15px;cursor:pointer;list-style:none}.plantao-m summary::-webkit-details-marker{display:none}.plantao-m summary::after{content:"";width:8px;height:8px;border-right:2px solid #b3122b;border-bottom:2px solid #b3122b;transform:rotate(45deg) translateY(-2px);transition:transform .2s}.plantao-m[open] summary::after{transform:rotate(-135deg)}.plantao-m summary:focus-visible{outline:3px solid #fff;outline-offset:2px}.plantao-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin-top:10px}.plantao-g button{font:inherit;text-align:left;border:0;border-radius:14px;background:rgba(255,255,255,.14);color:#fff;padding:10px 14px;min-height:56px;cursor:pointer;border-left:5px solid #ff7b8a}.plantao-g button:hover,.plantao-g button:focus-visible{background:rgba(255,255,255,.24);outline:none}.plantao-g b{display:block;font-size:16px}.plantao-g small{display:block;font-size:12px;opacity:.85}</style></div>
 </header>
@@ -3417,7 +3417,7 @@ const MODES = [
   { id: 'modo-cad', btn: 'cadBtn', set: 'plantao', area: 'Emergência', also: ['Endócrino', 'CTI'], name: 'CAD/EHH', sub: 'volume, K, insulina', what: 'Modo guiado: critérios, volume, potássio, insulina, resolução e transição', kw: 'cetoacidose diabetica estado hiperglicemico hiperosmolar insulina potassio bicarbonato' },
   { id: 'modo-avc', btn: 'avcBtn', set: 'plantao', area: 'Emergência', also: ['Neuro'], name: 'AVC', sub: 'janela, trombolítico', what: 'Modo guiado: janela terapêutica, contraindicações e dose de tenecteplase ou alteplase', kw: 'acidente vascular cerebral isquemico trombolise tenecteplase alteplase trombectomia' },
   { id: 'modo-anafilaxia', btn: 'anaBtn', set: 'plantao', area: 'Emergência', also: ['Pediatria'], name: 'Anafilaxia', sub: 'adrenalina IM', what: 'Modo guiado: critérios, adrenalina IM por peso, repetição e quadro refratário', kw: 'alergia choque anafilatico adrenalina epinefrina glucagon' },
-  { id: 'modo-parto', btn: 'partoBtn', set: 'plantao', area: 'Obstetrícia', also: ['Emergência'], name: 'Parto', sub: 'várias pacientes, alertas', what: 'Modo guiado para a maternidade: acompanha várias pacientes ao mesmo tempo, com próximos controles, alertas e evolução', kw: 'trabalho de parto partograma maternidade bcf dilatacao contracoes expulsivo labour care guide passagem de plantao puerperio imediato' },
+  { id: 'modo-parto', btn: 'partoBtn', set: 'plantao', area: 'Obstetrícia', also: ['Emergência'], name: 'Parto', sub: 'partograma, alertas', what: 'Modo guiado para a maternidade: acompanha várias pacientes ao mesmo tempo e monta o partograma a cada registro, com próximos controles, alertas e evolução', kw: 'trabalho de parto partograma maternidade bcf dilatacao contracoes expulsivo labour care guide passagem de plantao puerperio imediato' },
   { id: 'aps-has-dm', btn: 'apsHdBtn', set: 'aps', area: 'Preventiva', also: ['Cardio', 'Endócrino'], name: 'Revisão HAS/DM', sub: 'exames atrasados, metas', what: 'Ferramenta da APS: exames e consultas atrasados, metas e lembretes na hipertensão e no diabetes', kw: 'hipertensao diabetes acompanhamento exames anuais pes olhos hba1c' },
   { id: 'aps-insulina', btn: 'apsInsBtn', set: 'aps', area: 'Endócrino', also: ['Preventiva'], name: 'Insulina DM2', sub: 'início e ajuste da NPH', what: 'Ferramenta da APS: início e titulação da NPH e passagem para esquema pleno', kw: 'insulinizacao nph regular titulacao glicemia jejum diabetes tipo 2' },
   { id: 'aps-tb', btn: 'apsTbBtn', set: 'aps', area: 'Infecto', also: ['Pneumo', 'Preventiva'], name: 'Tuberculose', sub: 'doses por peso, ILTB', what: 'Ferramenta da APS: RHZE por peso, criança, ILTB e calendário do tratamento', kw: 'tb rhze rifampicina isoniazida iltb 3hp 4r infeccao latente' },
@@ -4539,7 +4539,7 @@ function renderList() {
 }
 
 // ---- telas
-const VIEWS = ['plantao', 'consulta', 'estudo', 'calculadoras', 'favoritos', 'sobre'];
+const VIEWS = ['plantao', 'maternidade', 'consulta', 'estudo', 'calculadoras', 'favoritos', 'sobre'];
 const isItem = () => { const h = decodeURIComponent(location.hash.slice(1)); return !!h && !h.startsWith('area=') && !h.startsWith('linha=') && !VIEWS.includes(h); };
 const modeCard = m => `<button type="button" class="mode ${m.set}" data-mode="${m.id}"><b>${esc(m.name)}</b><small>${esc(m.sub)}</small></button>`;
 const specs = ks => { const all = allItems(); return `<div class="spec">${ks.map(k => { const n = all.filter(c => inA(c, k)).length; return n ? `<a href="#area=${encodeURIComponent(k)}"><span class="icb">${ico(k)}</span><b>${esc(areaName(k))}<small>${n} itens</small></b></a>` : ''; }).join('')}</div>`; };
@@ -4547,18 +4547,27 @@ const lnk = '<a href="https://www.cuidadoparatodos.com.br/" target="_blank" rel=
 function renderHome() {
   const favs = FAV.map(byId).filter(Boolean), recs = REC.map(byId).filter(c => c && !FAV.includes(c.id));
   $('#main').innerHTML = `<div class="home"><h2 class="sr">O que você precisa agora?</h2>
-    <div class="doors"><a class="d1" href="#plantao">${ico('Emergência')}<span><b>Plantão</b><small>urgência e CTI</small></span></a><a class="d2" href="#consulta">${ico('consulta')}<span><b>Consulta</b><small>Clínica da Família</small></span></a><a class="d3" href="#estudo">${ico('estudo')}<span><b>Estudo</b><small>especialidades</small></span></a></div>
+    <div class="doors"><a class="d1" href="#plantao">${ico('Emergência')}<span><b>Plantão</b><small>urgência, CTI e maternidade</small></span></a><a class="d2" href="#consulta">${ico('consulta')}<span><b>Consulta</b><small>Clínica da Família</small></span></a><a class="d3" href="#estudo">${ico('estudo')}<span><b>Estudo</b><small>especialidades</small></span></a></div>
     <p class="h2s">Modos guiados em tempo real</p><div class="now">${MODES.filter(m => m.set === 'plantao').map(m => `<button type="button" data-mode="${m.id}">${esc(m.name)}</button>`).join('')}</div>
     ${favs.length ? `<p class="h2s"><span>Favoritos</span>${favs.length > 4 ? '<a href="#favoritos">Ver todos</a>' : ''}</p>${lst(favs.slice(0, 4))}` : ''}
     ${recs.length ? `<p class="h2s">Abertos recentemente</p>${lst(recs.slice(0, favs.length ? 3 : 4))}` : favs.length ? '' : `<p class="h2s">Para começar</p>${lst(['dose-ped', 'has', 'prenatal-rio', 'ckd-epi'].map(byId).filter(Boolean))}<p class="what" style="color:var(--muted);font-size:14px">Toque em ☆ Favoritar em qualquer cartão para fixá-lo aqui.</p>`}${verAviso()}<p class="homev">Versão ${verTxt()} · <a href="#sobre">Sobre e meus dados</a></p></div>`;
 }
+const MATER = [
+  ['Emergências', ['hpp', 'pe-grave', 'sangramento-gest', 'abortamento', 'sepse-materna-fluxo', 'violencia-sexual']],
+  ['Trabalho de parto', ['partograma', 'tpp', 'rpm', 'ctg', 'ctg-leitura']],
+  ['Doses e cálculos', ['ocitocina', 'sulfato-mg', 'ic-hpp', 'corticoide-antenatal', 'gbs', 'sepse-materna', 'hellp', 'bishop', 'ig-usg', 'ig-dum']],
+  ['Recém-nascido e pós-parto', ['reanimacao-neo', 'apgar', 'aleitamento-puerperio', 'lactacao', 'perda-gestacional']],
+  ['Gestação de risco', ['has-gest', 'dmg', 'alto-risco-ms']]];
 function renderView(v) {
   if (v === 'sobre') { renderSobre(); return; }
   const M = { plantao: () => `<h2 class="ttl">Plantão</h2><p class="what">modos guiados em tempo real</p><div class="modes">${MODES.filter(m => m.set === 'plantao').map(modeCard).join('')}</div>
       <section class="hs"><h3>Anamnese e evolução</h3>${lst([byId('registro-hosp')])}</section>
-      <section class="hs"><h3>Urgência, CTI e cirurgia</h3>${specs(['Emergência', 'CTI', 'Cirurgia'])}</section>
+      <section class="hs"><h3>Emergência, CTI, maternidade e cirurgia</h3>${specs(['Emergência', 'CTI', 'Cirurgia']).replace(/(<a href="#area=Cirurgia")/, `<a href="#maternidade"><span class="icb">${ico('Obstetrícia')}</span><b>Maternidade<small>${MATER.reduce((n, x) => n + x[1].length, 0)} itens</small></b></a>$1`)}</section>
       <section class="hs"><h3>Doses e cálculos rápidos</h3>${lst(['dose-ped', 'pcr-ped', 'sri', 'infusao', 'glasgow', 'news2', 'sulfato-mg', 'parkland'].map(byId).filter(Boolean))}</section>
       <section class="hs"><h3>Primeiro atendimento na unidade</h3>${lst([{ ...LINHAS.find(l => l.id === 'urgencia'), kind: 'Linha' }])}</section>`,
+    maternidade: () => `<h2 class="ttl">Maternidade</h2><p class="what">plantão obstétrico, sala de parto e pós-parto</p><div class="modes">${MODES.filter(m => m.id === 'modo-parto').map(modeCard).join('')}</div>
+      ${MATER.map(([t, ks]) => `<section class="hs"><h3>${t}</h3>${lst(ks.map(byId).filter(Boolean))}</section>`).join('')}
+      <p class="what"><a href="#area=Obstetr%C3%ADcia">Ver tudo de Obstetrícia</a> · <a href="#plantao">Voltar ao Plantão</a></p>`,
     consulta: () => `<div id="linhasHome"><h2 class="ttl">Atenção primária</h2><p class="what">Clínica da Família · linhas de cuidado da SMS-Rio</p>
       <h3>Na visita e para o paciente</h3>${lst([byId('registro-vd'), byId('orientacoes-paciente'), byId('cartilhas-alimentacao')])}<h3 style="margin-top:20px">Ferramentas da consulta</h3><div class="modes apsq">${MODES.filter(m => m.set === 'aps').map(modeCard).join('')}</div>
       <div class="xl">${lnk}</div>
@@ -4581,7 +4590,7 @@ function renderArea(k) {
   $('#main').querySelectorAll('[data-seg]').forEach(b => b.addEventListener('click', () => { const o = LS('guia-seg', {}); o[k] = b.dataset.seg; LSset('guia-seg', o); $('#main').querySelectorAll('[data-seg]').forEach(x => x.setAttribute('aria-selected', x === b)); $('#main').querySelectorAll('[data-pan]').forEach(p => { p.hidden = p.dataset.pan !== b.dataset.seg; }); }));
 }
 function tabbar() {
-  const h = decodeURIComponent(location.hash.slice(1)), on = document.body.classList.contains('searching') ? 1 : h === 'calculadoras' || (cur && cur.kind !== 'Fluxograma' && CALCS.some(c => c.id === h)) ? 2 : h === 'favoritos' ? 3 : !h || ['plantao', 'consulta', 'estudo'].includes(h) ? 0 : -1;
+  const h = decodeURIComponent(location.hash.slice(1)), on = document.body.classList.contains('searching') ? 1 : h === 'calculadoras' || (cur && cur.kind !== 'Fluxograma' && CALCS.some(c => c.id === h)) ? 2 : h === 'favoritos' ? 3 : !h || ['plantao', 'maternidade', 'consulta', 'estudo'].includes(h) ? 0 : -1;
   let t = $('.tabbar'); if (!t) { t = document.createElement('div'); t.className = 'tabbar'; t.setAttribute('role', 'navigation'); t.setAttribute('aria-label', 'Principal'); t.innerHTML = `<a href="#">${ico('inicio')}Início</a><button type="button" id="tbq">${ico('busca')}Buscar</button><a href="#calculadoras">${ico('calc')}Calculadoras</a><a href="#favoritos">${ico('fav')}Favoritos</a>`; document.body.appendChild(t); const cl = () => { if (query) { $('#q').value = ''; query = ''; kindF = ''; renderList(); } }; t.querySelectorAll('a').forEach(a => a.addEventListener('click', cl)); $('#tbq').addEventListener('click', () => { window.scrollTo(0, 0); $('#q').focus(); $('#q').select(); }); }
   [...t.children].forEach((x, i) => x.setAttribute('aria-current', i === on));
 }
@@ -4681,6 +4690,7 @@ async function baixar(nome, blob) {
   if (ios && file && navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === 'AbortError') { e.code = 'declined'; throw { code: 'declined' }; } } }
   const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
 }
+window.guiaBaixar = baixar;
 const COPIA = ['guia-fav-v1'];
 async function copiaSalvar() {
   const o = { guia: 1, versao: verData(), em: new Date().toISOString().slice(0, 10) }; COPIA.forEach(k => { o[k] = LS(k, null); });
@@ -5295,7 +5305,8 @@ route();
  .pt-d li span{flex:1 1 0;min-width:0}.pt-d li small{display:block}.pt-d li b{font-variant-numeric:tabular-nums;text-align:right;flex:0 1 58%}.pt-d li.late b{color:var(--high)}.pt-d li.soon b{color:var(--mid)}
  .pt-x{font:inherit;font-size:13px;min-height:44px;min-width:44px;border:0;background:none;color:var(--high);text-decoration:underline;cursor:pointer;padding:0 4px}
  #ptLog li{grid-template-columns:3.6em minmax(0,1fr) auto;align-items:center}
- .pt-g{width:100%;height:auto;display:block;background:var(--panel);border-radius:12px;margin:8px 0}
+ .pt-pg{display:flex;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:8px 0}.pt-pg svg{display:block}.pt-pg>div:first-child{flex:none;border-right:1px solid #d5dbe5}#ptGs{overflow-x:auto;min-width:0;-webkit-overflow-scrolling:touch}
+ .pt-lg{font-size:13px;color:var(--muted);margin:0 0 8px}#ptGraf{scroll-margin-top:80px}
  </style>
  <div class="pcr-in">
   <div class="pcr-top"><button type="button" class="pb" data-p="lista" id="ptBack" style="min-height:44px" hidden>← Todas</button><b id="ptTitle">Modo Parto</b><button type="button" class="pb" data-p="close" style="min-height:44px">Fechar</button></div>
@@ -5308,12 +5319,14 @@ route();
   </div>
   <div id="ptPac" hidden>
    <div class="pcr-clocks"><div class="pcr-clk big" id="ptB1"><span id="ptL1">Fase</span><b id="ptV1">—</b><small id="ptS1"></small></div><div class="pcr-clk" id="ptB2"><span>Dilatação</span><b id="ptV2">—</b><small id="ptS2"></small></div><div class="pcr-clk" id="ptB3"><span>Próximo controle</span><b id="ptV3" style="font-size:22px">—</b><small id="ptS3"></small></div></div>
+   <button type="button" class="pb" data-p="verpg" style="width:100%;min-height:44px;margin:0 0 8px">Ver partograma</button>
    <div id="ptAl" aria-live="polite"></div>
    <section class="cad-sec"><h3><i>1</i>Registrar agora</h3><div id="ptReg"></div></section>
    <section class="cad-sec"><h3><i>2</i>Marcar o que aconteceu</h3><div id="ptEv"></div></section>
-   <section class="cad-sec"><h3><i>3</i>Próximos controles</h3><ul class="pt-d" id="ptDue"></ul><p id="ptDueN" style="font-size:13px;color:var(--muted);margin:0"></p></section>
-   <section class="cad-sec"><h3><i>4</i>O que fazer nesta fase</h3><div id="ptFase"></div></section>
-   <section class="cad-sec"><h3><i>5</i>Evolução</h3><div id="ptGraf"></div><ol class="pcr-log" id="ptLog"></ol></section>
+   <section class="cad-sec" style="scroll-margin-top:64px"><h3><i>3</i>Partograma</h3><div id="ptGraf"></div></section>
+   <section class="cad-sec"><h3><i>4</i>Próximos controles</h3><ul class="pt-d" id="ptDue"></ul><p id="ptDueN" style="font-size:13px;color:var(--muted);margin:0"></p></section>
+   <section class="cad-sec"><h3><i>5</i>O que fazer nesta fase</h3><div id="ptFase"></div></section>
+   <section class="cad-sec"><h3><i>6</i>Linha do tempo</h3><ol class="pcr-log" id="ptLog"></ol></section>
    <details id="ptIdD"><summary>Dados da paciente</summary><div id="ptId"></div></details>
    <div id="ptRn"></div>
    <div class="pcr-g" style="margin-top:8px"><button type="button" class="pb blue" data-p="copy">Copiar evolução<small>para o prontuário</small></button><button type="button" class="pb" data-p="apagar">Apagar paciente<small>depois da alta da sala</small></button></div>
@@ -5444,7 +5457,7 @@ route();
   const NUM=[['bcf','BCF','bpm',50,220],['ctr','Contrações em 10 min','',0,12],['dur','Duração da contração','s',5,180],['dil','Dilatação','cm',0,10],['alt','Altura (De Lee, −5 a +5)','',-5,5],['pas','PA sistólica','',50,260],['pad','PA diastólica','',20,160],['fc','Pulso materno','bpm',30,220],['tax','Temperatura','°C',33,43],['perda','Perda de sangue medida (total)','mL',0,6000]];
   const n1=x=>String(Math.round(x*10)/10).replace('.',',');
   const evs=(p,k)=>p.ev.filter(x=>x.k===k).sort((a,b)=>a.t-b.t),evT=(p,k)=>{const a=evs(p,k);return a.length?a[a.length-1].t:null;};
-  const com=(p,k)=>p.reg.filter(r=>r[k]!==undefined).sort((a,b)=>a.t-b.t),ult=(p,k)=>{const a=com(p,k);return a.length?a[a.length-1]:null;};
+  const com=(p,k)=>{const q=p.reg.filter(r=>r[k]!==undefined);if(k==='dil'&&!q.some(r=>r.dil>=10)){const x=p.ev.filter(v=>v.k==='exp').pop();if(x)q.push({t:x.t,dil:10});}return q.sort((a,b)=>a.t-b.t);},ult=(p,k)=>{const a=com(p,k);return a.length?a[a.length-1]:null;};
   function est(p,now){
    const o={},d=com(p,'dil');
    const a=d.find(r=>r.dil>=5),t10=d.find(r=>r.dil>=10),ee=evT(p,'exp');
@@ -5530,15 +5543,69 @@ route();
    $('ptCards').innerHTML=it.length?it.map(({p,c,d})=>{const o=est(p,now),u=ult(p,'dil'),b=ult(p,'bcf'),a=alertas(p,now).filter(x=>x.l!=='info');
     return '<button type="button" class="pt-c '+c+'" data-p="abre" data-id="'+p.id+'"><b>'+titulo(p)+'</b><span>'+FN[o.fase]+' há '+dur(now-o.ini)+(u&&!o.nasc?' · '+n1(u.dil)+' cm às '+hm(u.t):'')+(b&&!o.nasc?' · BCF '+b.bcf:'')+'</span>'+(a.length?'<span class="al">'+a.slice(0,2).map(x=>e(x.t)).join(' · ')+(a.length>2?' · +'+(a.length-2):'')+'</span>':'')+(d?'<span>'+d.nome+': '+(d.nunca?'sem registro':falta(d.t,now))+'</span>':'<span>Observação de 2 h completa</span>')+'</button>';}).join(''):'<p class="cad-out">Nenhuma paciente. Toque em Nova paciente.</p>';
    $('ptSom').innerHTML='Aviso sonoro: '+(S.som?'ligado':'desligado')+'<small>só com esta tela aberta</small>';$('ptSom').setAttribute('aria-pressed',S.som?'true':'false');}
-  function graf(p,now){
-   const d=com(p,'dil');if(!d.length)return '';
-   const a=com(p,'alt'),t0=Math.min(d[0].t,a.length?a[0].t:9e15),o=est(p,now),t1=Math.max(t0+4*H,Math.min(now,(o.nasc||now)))+15*M,X=t=>34+(t-t0)/(t1-t0)*296,Y=v=>12+(10-v)*15,YA=v=>Y(5-v);
-   let g='';for(let v=0;v<=10;v+=2)g+='<line x1="34" x2="330" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--line)"/><text x="28" y="'+(Y(v)+4)+'" text-anchor="end" font-size="11" fill="var(--muted)">'+v+'</text>';
-   const st=Math.max(1,Math.ceil((t1-t0)/H/6));for(let t=t0;t<=t1;t+=st*H)g+='<text x="'+X(t)+'" y="180" text-anchor="middle" font-size="11" fill="var(--muted)">'+hm(t)+'</text>';
-   const ln=(q,f,k,c,dash)=>q.length>1?'<polyline fill="none" stroke="'+c+'" stroke-width="2.5"'+(dash?' stroke-dasharray="5 4"':'')+' points="'+q.map(r=>X(r.t)+','+f(r[k])).join(' ')+'"/>':'';
-   g+=ln(a,YA,'alt','var(--mid)',1)+a.map(r=>'<path d="M'+(X(r.t)-5)+' '+(YA(r.alt)+5)+'h10l-5 -10z" fill="var(--mid)"/>').join('');
-   g+=ln(d,Y,'dil','var(--brand)')+d.map(r=>'<circle cx="'+X(r.t)+'" cy="'+Y(r.dil)+'" r="5" fill="var(--brand)"/>').join('');
-   return '<svg class="pt-g" viewBox="0 0 340 190" role="img" aria-label="Dilatação de '+n1(d[0].dil)+' a '+n1(d[d.length-1].dil)+' cm">'+g+'</svg><p style="font-size:13px;color:var(--muted);margin:0 0 8px">Círculo: dilatação em cm. Triângulo: altura da cabeça (desce quando a cabeça desce).</p>';}
+  // ----- partograma: desenhado a partir dos registros. Cores fixas (papel branco) para poder salvar como imagem.
+  const PG={h:44,top:18,cm:19,az:'#0b4a8f',or:'#b45309',ve:'#a11226',ln:'#d5dbe5',tx:'#334155'};
+  function partograma(p,now){
+   const o=est(p,now),all=p.reg.concat(p.ev);if(!all.length)return null;
+   const d=com(p,'dil'),a=com(p,'alt'),b=com(p,'bcf'),pri=Math.min.apply(null,all.map(r=>r.t)),fim=o.plac||o.nasc||now;
+   let t0=o.ativa?Math.max(pri,o.ativa-H):Math.max(pri,fim-12*H);const c0=new Date(t0);c0.setMinutes(0,0,0);t0=c0.getTime();
+   const nh=Math.max(8,Math.min(36,Math.ceil((fim-t0)/H+(o.nasc?.3:1)))),W=nh*PG.h,X=t=>(t-t0)/H*PG.h,T=(x,y,s,q)=>'<text x="'+x+'" y="'+y+'" font-size="'+((q&&q.f)||10)+'" fill="'+((q&&q.c)||PG.tx)+'" text-anchor="'+((q&&q.a)||'middle')+'"'+(q&&q.b?' font-weight="700"':'')+'>'+e(s)+'</text>',L=(x1,y1,x2,y2,c,w,ds)=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+(c||PG.ln)+'" stroke-width="'+(w||1)+'"'+(ds?' stroke-dasharray="'+ds+'"':'')+'/>',dentro=r=>r.t>=t0&&r.t<=t0+nh*H;
+   let g='',l='',y=PG.top;const grade=(y0,h,meia)=>{for(let i=0;i<=nh*(meia?2:1);i++)g+=L(i*PG.h/(meia?2:1),y0,i*PG.h/(meia?2:1),y0+h,i%2&&meia?'#e9edf3':PG.ln);};
+   for(let i=0;i<=nh;i++)g+=T(i*PG.h+(i===0?1:i===nh?-1:0),12,String(new Date(t0+i*H).getHours()).padStart(2,'0')+'h',{a:i===0?'start':i===nh?'end':'middle',b:1});l+=T(56,12,'Hora',{a:'end',b:1});
+   // dilatacao e descida
+   const y1=y,Y=v=>y1+(10-v)*PG.cm,YA=v=>Y(5-v);grade(y1,10*PG.cm);
+   for(let v=0;v<=10;v++){g+=L(0,Y(v),W,Y(v));l+=T(26,Y(v)+4,String(v),{a:'end',c:PG.az,b:1});const z=5-v;l+=T(56,Y(v)+4,(z>0?'+':z<0?'−':'')+Math.abs(z),{a:'end',c:PG.or});}
+   l+='<text transform="translate(9 '+(y1+95)+') rotate(-90)" font-size="10" font-weight="700" text-anchor="middle" fill="'+PG.az+'">Dilatação (cm)</text>';
+   if(S.lin){const f=d.find(r=>r.dil>=5);if(f&&f.dil<10){const s=Math.floor(f.t/H)*H+H,te=s+(10-f.dil)*H;[[0,'alerta','#b45309'],[4,'ação','#a11226']].forEach(([k,n,c])=>{const xa=X(s+k*H),xb=X(te+k*H);if(xa<W){const fx=Math.min(1,(W-xa)/(xb-xa));g+=L(xa,Y(f.dil),xa+(xb-xa)*fx,Y(f.dil+(10-f.dil)*fx),c,1.5,'6 4')+T(Math.min(W-14,xa+(xb-xa)*fx*.5+4),Y(f.dil+(10-f.dil)*fx*.5)+12,n,{c,a:'start',f:9});}});}}
+   const lin=(q,f,c,ds)=>q.length>1?'<polyline fill="none" stroke="'+c+'" stroke-width="2.5"'+(ds?' stroke-dasharray="5 4"':'')+' points="'+q.map(r=>X(r.t).toFixed(1)+','+f(r).toFixed(1)).join(' ')+'"/>':'';
+   const dd=d.filter(dentro),aa=a.filter(dentro);
+   g+=lin(aa,r=>YA(r.alt),PG.or,1)+aa.map(r=>'<circle cx="'+X(r.t).toFixed(1)+'" cy="'+YA(r.alt)+'" r="6" fill="#fff" stroke="'+PG.or+'" stroke-width="2"/>').join('');
+   g+=lin(dd,r=>Y(r.dil),PG.az)+dd.map(r=>'<path d="M'+(X(r.t)-6).toFixed(1)+' '+(Y(r.dil)+5)+'h12l-6 -11z" fill="'+PG.az+'"/>').join('');
+   y=y1+10*PG.cm+16;
+   // BCF
+   const y2=y,YB=v=>y2+(180-Math.max(90,Math.min(180,v)))*.8;g+='<rect x="0" y="'+YB(160)+'" width="'+W+'" height="'+(YB(110)-YB(160))+'" fill="#e8f3ec"/>';grade(y2,72);
+   for(let v=100;v<=180;v+=20){g+=L(0,YB(v),W,YB(v));l+=T(56,YB(v)+4,String(v),{a:'end'});}l+='<text transform="translate(9 '+(y2+36)+') rotate(-90)" font-size="10" font-weight="700" text-anchor="middle" fill="'+PG.tx+'">BCF</text>';
+   const bb=b.filter(dentro);g+=lin(bb,r=>YB(r.bcf),PG.tx)+bb.map(r=>{const m=r.bcf<110||r.bcf>=160||'vtl'.includes(r.dec||'x');return '<circle cx="'+X(r.t).toFixed(1)+'" cy="'+YB(r.bcf)+'" r="4" fill="'+(m?PG.ve:PG.tx)+'"/>';}).join('');
+   y=y2+72+12;
+   // contracoes: um quadradinho por contracao, ultima medida de cada meia hora
+   const bin=(q,k,m)=>{const z={};q.filter(dentro).forEach(r=>{if(r[k]!==undefined&&r[k]!=='')z[Math.floor((r.t-t0)/(m*M))]=r;});return z;};
+   const y3=y;grade(y3,60,1);for(let i=0;i<=5;i++)g+=L(0,y3+i*12,W,y3+i*12);const ct=bin(com(p,'ctr'),'ctr',30);
+   Object.keys(ct).forEach(i=>{const r=ct[i],n=Math.min(5,Math.round(r.ctr)),du=r.dur;for(let j=0;j<n;j++)g+='<rect x="'+(i*22+2)+'" y="'+(y3+60-(j+1)*12+2)+'" width="18" height="8" fill="'+(du===undefined?'#fff':du>=40?PG.az:du>=20?'#8fb4dd':'#fff')+'" stroke="'+PG.az+'"'+(du!==undefined&&du<20?' stroke-dasharray="2 2"':'')+'/>';if(r.ctr>5)g+=T(i*22+11,y3-1,String(r.ctr),{c:PG.ve,b:1,f:9});});
+   l+=T(56,y3+24,'Contrações',{a:'end',b:1})+T(56,y3+37,'em 10 min',{a:'end'});y=y3+60+6;
+   // linhas de texto
+   const row=(n,f)=>{g+=L(0,y,W,y)+L(0,y+18,W,y+18);l+=T(56,y+13,n,{a:'end',b:1,f:9});f(y+13);y+=18;};
+   const LQ={i:'I',c:'C',m:'M',e:'ME',s:'S'},yR=y;
+   row('Bolsa/líquido',Yt=>{const z=bin(com(p,'liq'),'liq',30);Object.keys(z).forEach(i=>g+=T(i*22+11,Yt,LQ[z[i].liq],{b:1,c:'es'.includes(z[i].liq)?PG.ve:PG.tx}));if(o.bolsa&&o.bolsa>=t0){const i=Math.floor((o.bolsa-t0)/(30*M));if(!z[i]||z[i].liq==='i')g+=T(i*22+11,Yt,'R',{b:1});}});
+   row('Ocitocina',Yt=>evs(p,'oci').concat(evs(p,'ocioff')).filter(dentro).forEach(x=>g+=T(X(x.t)+2,Yt,x.k==='oci'?x.v:'0',{a:'start',b:1})));
+   row('PA',Yt=>{const z=bin(com(p,'pas'),'pas',60);Object.keys(z).forEach(i=>g+=T(i*44+22,Yt,z[i].pas+(z[i].pad!==undefined?'×'+z[i].pad:''),{f:9.5,c:z[i].pas>=140||z[i].pad>=90||z[i].pas<80?PG.ve:PG.tx}));});
+   row('Pulso',Yt=>{const z=bin(com(p,'fc'),'fc',60);Object.keys(z).forEach(i=>g+=T(i*44+22,Yt,String(z[i].fc),{c:z[i].fc>=120||z[i].fc<60?PG.ve:PG.tx}));});
+   row('Temp.',Yt=>{const z=bin(com(p,'tax'),'tax',60);Object.keys(z).forEach(i=>g+=T(i*44+22,Yt,n1(z[i].tax),{c:z[i].tax>=37.5||z[i].tax<35?PG.ve:PG.tx}));});
+   grade(yR,y-yR);
+   // acontecimentos: linha vertical numerada
+   const ex=[],n0={bolsa:'bolsa rompeu',amnio:'amniotomia',analg:'peridural',atb:'antibiótico',exp:'dilatação total',nasc:'nascimento',plac:'placenta'};p.ev.filter(x=>n0[x.k]&&dentro(x)).sort((q,w)=>q.t-w.t).forEach(x=>{ex.push(hm(x.t)+' '+n0[x.k]);if(x.k==='plac')return;const c=x.k==='nasc'?PG.ve:'#64748b';g+=L(X(x.t),y1,X(x.t),y1+10*PG.cm,c,x.k==='nasc'?2.5:1.2,x.k==='nasc'?'':'2 3')+'<circle cx="'+X(x.t).toFixed(1)+'" cy="'+(y1+10*PG.cm+7)+'" r="7" fill="'+c+'"/>'+T(X(x.t),y1+10*PG.cm+10.5,String(ex.length),{c:'#fff',b:1,f:9});});
+   if(!o.nasc&&now<t0+nh*H)g+=L(X(now),y1,X(now),y,'#0b4a8f',1,'1 4');
+   return {W,Hh:y+4,g,l,ex:ex.map((x,i)=>(i+1)+'. '+x),cort:pri<t0};}
+  const SV=(w,h,x,ex)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" font-family="Arial, Helvetica, sans-serif"'+(ex||'')+'><rect width="'+w+'" height="'+h+'" fill="#fff"/>'+x+'</svg>';
+  let gT=0,novoReg=true;
+  function pintaGraf(p,now,fimTela){
+   gT=now;const q=partograma(p,now),el=$('ptGraf'),old=$('ptGs'),sl=old?old.scrollLeft:0,perto=!old||old.scrollLeft+old.clientWidth>old.scrollWidth-30;
+   if(!q){el.innerHTML='<div class="cad-out"><p style="margin:0">Salve o primeiro registro e o partograma começa a ser desenhado aqui.</p></div>';return;}
+   const d=com(p,'dil');
+   el.innerHTML='<div class="pt-pg"><div>'+SV(60,q.Hh,q.l,' aria-hidden="true"')+'</div><div id="ptGs" tabindex="0">'+SV(q.W,q.Hh,q.g,' role="img" aria-label="Partograma'+(d.length?': dilatação de '+n1(d[0].dil)+' cm às '+hm(d[0].t)+' a '+n1(d[d.length-1].dil)+' cm às '+hm(d[d.length-1].t):'')+'. Os valores estão na linha do tempo."')+'</div></div>'
+    +(q.ex.length?'<p class="pt-lg">'+q.ex.map(e).join(' · ')+'</p>':'')
+    +'<p class="pt-lg"><b>Triângulo azul:</b> dilatação. <b>Círculo laranja:</b> altura da cabeça (De Lee). <b>Contrações:</b> 1 quadrado cada; cheio, 40 s ou mais; claro, 20 a 39 s; tracejado, menos de 20 s. <b>Líquido:</b> I íntegra, R rota, C claro, M mecônio, ME mecônio espesso, S sangue. <b>Vermelho:</b> fora do limite.'+(q.cort?' Começa 1 h antes da fase ativa; o que veio antes está na linha do tempo.':'')+'</p>'
+    +'<label class="cad-ck"><input type="checkbox" id="ptLin"'+(S.lin?' checked':'')+'><span>Mostrar linhas de alerta e ação (modelo clássico)<small style="display:block;color:var(--muted)">1 cm por hora, a partir de 5 cm. A OMS e o MS 2022 não recomendam mais usar essa linha para decidir.</small></span></label>'
+    +'<button type="button" class="pb" data-p="img" style="width:100%">Salvar partograma como imagem</button>';
+   const n=$('ptGs');n.scrollLeft=fimTela||perto?n.scrollWidth:sl;}
+  async function salvaImg(){
+   const p=pac(),q=p&&partograma(p,Date.now());if(!q){toast('Ainda não há registro');return;}
+   const o=est(p,Date.now()),w=q.W+76,leg=[],h1=46;let li='';q.ex.forEach(x=>{if((li+x).length>w/6.2){leg.push(li);li='';}li+=(li?'  ·  ':'')+x;});if(li)leg.push(li);
+   const h=q.Hh+h1+leg.length*14+24,tx=(x,y,s,f,b)=>'<text x="'+x+'" y="'+y+'" font-size="'+f+'" fill="#0f172a"'+(b?' font-weight="700"':'')+'>'+e(s)+'</text>';
+   const sv=SV(w,h,tx(8,18,'Partograma · '+(p.leito||'Sem leito'),14,1)+tx(8,34,(o.nul?'Sem parto vaginal antes':'Com parto vaginal antes')+(p.ig?' · IG '+p.ig+' sem':'')+' · '+new Date(est(p,Date.now()).ativa||p.t0).toLocaleDateString('pt-BR'),10)+'<g transform="translate(4 '+h1+')">'+q.l+'</g><g transform="translate(66 '+h1+')">'+q.g+'</g>'+leg.map((x,i)=>tx(8,q.Hh+h1+14+i*14,x,10)).join('')+tx(8,h-6,'Gerado no Guia de bolso. Não substitui o partograma oficial.',8));
+   try{const im=new Image();await new Promise((ok,no)=>{im.onload=ok;im.onerror=no;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(sv);});
+    const c=document.createElement('canvas');c.width=w*2;c.height=h*2;const x=c.getContext('2d');x.scale(2,2);x.drawImage(im,0,0,w,h);const bl=await new Promise(r=>c.toBlob(r,'image/png')),nome='partograma-'+((p.leito||'sem-leito').normalize('NFD').replace(/[^\w]+/g,'-').toLowerCase())+'.png';
+    if(window.claude&&window.claude.use){const dl=await window.claude.use('downloads');if(!dl)throw 0;await dl.save({filename:nome,data:bl});}else await window.guiaBaixar(nome,bl);toast('Imagem pronta');}
+   catch(x){toast(x&&x.code==='declined'?'Cancelado':'Aqui não dá para salvar. Abra no navegador');}}
   const linhaReg=r=>{const L=[];if(r.dil!==undefined)L.push('dilatação '+n1(r.dil)+' cm');if(r.alt!==undefined)L.push('altura '+(r.alt>0?'+':'')+String(r.alt).replace('-','−'));if(r.bcf!==undefined)L.push('BCF '+r.bcf);if(r.dec)L.push(DEC[r.dec]);if(r.ctr!==undefined)L.push(r.ctr+' contrações/10 min'+(r.dur!==undefined?' de '+r.dur+' s':''));else if(r.dur!==undefined)L.push('contração de '+r.dur+' s');if(r.liq)L.push(r.liq==='i'?LIQ.i:'líquido '+LIQ[r.liq]);if(r.pas!==undefined)L.push('PA '+r.pas+(r.pad!==undefined?'×'+r.pad:''));else if(r.pad!==undefined)L.push('PAD '+r.pad);if(r.fc!==undefined)L.push('pulso '+r.fc);if(r.tax!==undefined)L.push('Tax '+n1(r.tax)+' °C');if(r.ton)L.push({c:'útero contraído, sangramento normal',a:'útero amolecido',s:'útero contraído com sangramento aumentado'}[r.ton]);if(r.perda!==undefined)L.push('perda '+r.perda+' mL');if(r.obs)L.push(r.obs);return L.join(', ');};
   const linhaEv=x=>EV[x.k]+(x.k==='oci'&&x.v?' a '+x.v+' mL/h ('+n1((N(x.v)||0)/6)+' mUI/min se 5 UI em 500 mL)':x.v?': '+x.v:'');
   const tl=p=>p.reg.map(r=>({t:r.t,x:linhaReg(r),i:r.i,q:'reg'})).concat(p.ev.map(v=>({t:v.t,x:linhaEv(v),i:v.i,q:'ev'}))).sort((a,b)=>a.t-b.t);
@@ -5562,14 +5629,14 @@ route();
    else{if(!evT(p,'ut'))B+=bt('ut');if(!o.plac)B+=bt('plac');}
    $('ptEv').innerHTML='<div class="pt-f"><label class="field"><span>Hora (vazio = agora)</span><input id="ptEvH" type="time"></label><label class="field"><span>'+(o.nasc?'Detalhe (opcional)':'Ocitocina (mL/h) ou detalhe')+'</span><input id="ptEvV" type="text" autocomplete="off" maxlength="120"></label></div><div class="pcr-g">'+B+bt('nota','use o detalhe')+'</div>';
    $('ptFase').innerHTML=box('','',FT[o.fase]);
-   $('ptGraf').innerHTML=graf(p,now);
+   pintaGraf(p,now,novoReg);novoReg=false;
    $('ptLog').innerHTML=tl(p).reverse().map(x=>'<li><b>'+hm(x.t)+'</b><span>'+e(x.x)+'</span><button type="button" class="pt-x" data-p="del" data-q="'+x.q+'" data-i="'+x.i+'" aria-label="Apagar registro das '+hm(x.t)+'">apagar</button></li>').join('');
    $('ptRn').innerHTML=o.nasc?'<details open><summary>Nascimento</summary><div class="pt-f">'+[['via','Via'],['ap','Apgar 1º e 5º min'],['peso','Peso (g)'],['per','Períneo']].map(([k,l])=>'<label class="field"><span>'+l+'</span><input data-rn="'+k+'" type="text" autocomplete="off" value="'+e((p.rn||{})[k])+'"></label>').join('')+'</div></details>':'';
    dyn(now);}
   function idForm(){
    const p=pac();if(!p)return;const sel=(k,l,ops)=>'<label class="field"><span>'+l+'</span><select data-id="'+k+'">'+ops.map(x=>'<option value="'+x[0]+'"'+((p[k]||'')===x[0]?' selected':'')+'>'+x[1]+'</option>').join('')+'</select></label>',ck=(k,l)=>'<label class="cad-ck"><input type="checkbox" data-id="'+k+'"'+(p[k]?' checked':'')+'><span>'+l+'</span></label>';
    $('ptId').innerHTML='<div class="pt-f"><label class="field"><span>Leito ou iniciais</span><input data-id="leito" type="text" autocomplete="off" maxlength="24" value="'+e(p.leito)+'"></label><label class="field"><span>Idade gestacional <span class="unit">sem</span></span><input data-id="ig" type="text" inputmode="decimal" autocomplete="off" value="'+e(p.ig)+'"></label>'+sel('par','Partos vaginais antes',[['n','Nenhum'],['m','Um ou mais']])+sel('gbs','Cultura para GBS',[['','Desconhecida'],['p','Positiva'],['n','Negativa']])+'</div>'+ck('cic','Cesárea ou cicatriz no útero')+ck('has','Hipertensão ou pré-eclâmpsia')+ck('alto','Outro alto risco (BCF a cada 15 min)');}
-  function abre(id,novo){S.cur=id;save();$('ptLista').hidden=true;$('ptPac').hidden=false;$('ptBack').hidden=false;$('ptTxt').hidden=true;$('ptIdD').open=!!novo;$('ptPac').insertBefore($('ptIdD'),novo?$('ptPac').firstChild:$('ptRn'));idForm();est1();ov.scrollTop=0;}
+  function abre(id,novo){S.cur=id;save();$('ptLista').hidden=true;$('ptPac').hidden=false;$('ptBack').hidden=false;$('ptTxt').hidden=true;$('ptIdD').open=!!novo;novoReg=true;$('ptGraf').innerHTML='';$('ptPac').insertBefore($('ptIdD'),novo?$('ptPac').firstChild:$('ptRn'));idForm();est1();ov.scrollTop=0;}
   function volta(){S.cur=null;save();$('ptLista').hidden=false;$('ptPac').hidden=true;$('ptBack').hidden=true;$('ptTitle').textContent='Modo Parto';lista(Date.now());ov.scrollTop=0;}
   function hora(v){const now=Date.now();if(!v)return now;const [h,m]=v.split(':').map(Number),d=new Date(now);d.setHours(h,m,0,0);let t=d.getTime();if(t>now+M)t-=24*H;return t;}
   const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
@@ -5579,12 +5646,12 @@ route();
    if(!Object.keys(r).length){toast('Preencha pelo menos um campo');return;}
    r.t=hora(ov.querySelector('[data-r="hora"]').value);r.i=uid();p.t0=Math.min(p.t0,r.t);
    const rompeu=r.liq&&r.liq!=='i'&&!evT(p,'bolsa')&&!evT(p,'amnio');if(rompeu)p.ev.push({k:'bolsa',t:r.t,i:uid(),v:'hora do registro, confira'});
-   p.reg.push(r);save();est1();toast(rompeu?'Salvo. Confira a hora da rotura da bolsa':'Salvo às '+hm(r.t));ov.scrollTop=0;}
+   p.reg.push(r);save();novoReg=true;est1();toast(rompeu?'Salvo. Confira a hora da rotura da bolsa':'Salvo às '+hm(r.t));ov.scrollTop=0;}
   function salvaEv(k){
    const p=pac(),v=$('ptEvV').value.trim(),t=hora($('ptEvH').value);
    if(k==='nota'&&!v){toast('Escreva a nota no detalhe');return;}
    if(k==='oci'&&N(v)===null){toast('Escreva a dose em mL/h');$('ptEvV').focus();return;}
-   p.t0=Math.min(p.t0,t);p.ev.push({k,t,v,i:uid()});save();est1();toast(EV[k]+' às '+hm(t));if(k==='nasc'||k==='exp')ov.scrollTop=0;}
+   p.t0=Math.min(p.t0,t);p.ev.push({k,t,v,i:uid()});save();novoReg=true;est1();toast(EV[k]+' às '+hm(t));if(k==='nasc'||k==='exp')ov.scrollTop=0;}
   function resumo(p,now,curto){
    const o=est(p,now),L=[],dt=t=>new Date(t).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),u=k=>ult(p,k);
    L.push((p.leito||'Sem leito')+' - '+(o.nul?'sem parto vaginal anterior':'com parto vaginal anterior')+(p.ig?', IG '+p.ig+' sem':'')+', GBS '+({p:'positivo',n:'negativo'}[p.gbs]||'desconhecido')+(p.cic?', cicatriz uterina':'')+(p.has?', hipertensa':'')+(p.alto?', alto risco':''));
@@ -5596,12 +5663,13 @@ route();
    else{L.push('','Linha do tempo:');tl(p).forEach(x=>L.push('- '+dt(x.t)+': '+x.x));}
    return L.join('\n');}
   function bip(){if(!S.som)return;try{snd=snd||new (window.AudioContext||window.webkitAudioContext)();snd.resume&&snd.resume();[0,.25].forEach(d=>{const q=snd.createOscillator(),g=snd.createGain();q.frequency.value=880;g.gain.value=.12;q.connect(g);g.connect(snd.destination);q.start(snd.currentTime+d);q.stop(snd.currentTime+d+.15);});}catch(x){}}
-  function tick(){if(!ov.classList.contains('on'))return;const now=Date.now();if(S.cur&&pac())dyn(now);else lista(now);
+  function tick(){if(!ov.classList.contains('on'))return;const now=Date.now();if(S.cur&&pac()){dyn(now);if(now-gT>=60000&&!est(pac(),now).nasc)pintaGraf(pac(),now);}else lista(now);
    let novo=false;S.p.forEach(p=>{const d=deves(p,now)[0];if(d&&!d.nunca&&now>d.t){const c=p.id+d.k+d.t;if(!avis[c]){avis[c]=1;novo=true;}}});if(novo){bip();try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(x){}}}
   function conf(b,fn){if(!b.dataset.arm){const o=b.innerHTML;b.dataset.arm='1';b.innerHTML='Toque de novo';setTimeout(()=>{if(b.dataset.arm){delete b.dataset.arm;b.innerHTML=o}},3500);return;}delete b.dataset.arm;fn();}
   const close=mkOv(ov,$('partoBtn'),()=>{const sv=load();if(sv)S=Object.assign({p:[],cur:null,som:false},sv);if(S.cur&&pac())abre(S.cur);else volta();},tick,10000);
   const idUp=ev=>{const t=ev.target,p=pac();if(!p)return;if(t.dataset.id&&t.closest('#ptId')){p[t.dataset.id]=t.type==='checkbox'?t.checked:t.value;save();dyn(Date.now());}else if(t.dataset.rn){p.rn=p.rn||{};p.rn[t.dataset.rn]=t.value;save();}};
   ov.addEventListener('input',idUp);ov.addEventListener('change',idUp);
+  ov.addEventListener('change',ev=>{if(ev.target.id==='ptLin'){S.lin=ev.target.checked;save();pintaGraf(pac(),Date.now());}});
   ov.addEventListener('click',ev=>{const b=ev.target.closest('[data-p]');if(!b)return;const c=b.dataset.p,p=pac();
    if(c==='close')close();
    else if(c==='lista')volta();
@@ -5611,6 +5679,8 @@ route();
    else if(c==='reg')salvaReg();
    else if(c==='ev')salvaEv(b.dataset.k);
    else if(c==='del')conf(b,()=>{p[b.dataset.q]=p[b.dataset.q].filter(x=>x.i!==b.dataset.i);save();est1();toast('Registro apagado');});
+   else if(c==='img')salvaImg();
+   else if(c==='verpg')$('ptGraf').closest('section').scrollIntoView({block:'start',behavior:'smooth'});
    else if(c==='copy')copyTo($('ptTxt'),resumo(p,Date.now()));
    else if(c==='copytudo'){if(!S.p.length){toast('Nenhuma paciente');return;}copyTo($('ptTxtAll'),S.p.map((x,i)=>(i+1)+') '+resumo(x,Date.now(),true)).join('\n\n'));}
    else if(c==='apagar')conf(b,()=>{S.p=S.p.filter(x=>x.id!==S.cur);volta();toast('Paciente apagada');});});

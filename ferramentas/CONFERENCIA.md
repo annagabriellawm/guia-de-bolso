@@ -61,3 +61,5 @@ Modos guiados: CAD/EHH conferido no texto completo do consenso (PMC11343900, por
 31/12/2026, 19a rodada: hpp, pe-grave, sepse-materna-fluxo, calculadoras sulfato e ic-hpp comparados com o Manual de Emergencias Obstetricas SMS-Rio 1a ed. 2025 (inteiro). A 2a ed. 2026, ja citada nos cartoes, fica na Biblioteca SUBPAV com login: nao reaberta; na leitura de 12/2026 faltavam nela as doses de ocitocina, metilergometrina e tranexamico. DPP: FEBRASGO protocolo 53 (Femina 09/2026) e fluxograma 05/2026 substituem o HUAB 2021. BJA Education 2024 nao abriu.
 
 31/12/2026, 20a rodada: tpp, rpm e partograma (MS 2022 alto risco caps. 6 e 7; MS parto normal 2022, versao preliminar, 200 mil de 269 mil caracteres; HC-UFTM 2026; FIGO 2025). Modo NOVO: modo-parto (localStorage guia-parto-v1, varias pacientes). Manual OMS do Labour Care Guide so por trechos (iris.who.int e fogsi nao abriram). ACOG 171, 217 e CPG 8 nao reabertos.
+
+31/12/2026, 21a rodada: Modo Parto desenha o partograma (dilatacao, De Lee, BCF, contracoes, liquido, ocitocina, sinais vitais) e salva em imagem; linhas classicas opcionais. Tela Maternidade em Plantao (const MATER). Sem mudanca de conteudo clinico.
