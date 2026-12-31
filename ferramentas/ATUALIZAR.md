@@ -17,7 +17,8 @@
 - A barra inferior sobe só em `.netlify.app`, por causa do selo do plano gratuito.
 
 ## Observações
-- O GitHub Pages ficou ativado, mas travado na fila em 30/12/2026. Não é usado.
+- GitHub Pages ativo e sem limite de créditos: https://annagabriellawm.github.io/guia-de-bolso/ (cópia sempre atual, útil quando o Netlify parar).
+- Netlify gratuito: 300 créditos por mês, 15 por publicação (cerca de 20 envios).
 - Repositório público: não colocar dados de pacientes, senhas ou anotações pessoais.
 
 ## Fonte e ferramentas (30/12/2026)
