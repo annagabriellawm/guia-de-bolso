@@ -76,3 +76,5 @@ Modos guiados: CAD/EHH conferido no texto completo do consenso (PMC11343900, por
 01/01/2027, 22a rodada: a pedido da Anna, o folheto o-ansiedade perdeu o quadro Para quem e indicado e ficou em 2 paginas, com passos curtos e numerados. As indicacoes por diretriz continuam so no cartao saude-mental-aps.
 
 01/01/2027, 23a rodada: folheto o-insonia reescrito em frases mais curtas, sem mudar conduta, cortes nem avisos (fontes nao reabertas). O quadro de ajuste do tempo na cama foi para a parte da equipe.
+
+01/01/2027, 24a rodada: Receita ilustrada refeita a pedido da Anna. Entrada em texto livre (um remedio por linha), quantidade propria por horario, horario em jejum, dias da semana e uso se precisar; PDF com desenho da dose. O que nao foi entendido ou foi suposto fica marcado e o PDF sai como rascunho ate conferir. Nao confere dose nem interacao. Base: Sharko 2022 (so o resumo).
